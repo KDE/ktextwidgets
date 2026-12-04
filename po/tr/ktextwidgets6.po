@@ -23,7 +23,7 @@ msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:49+0000\n"
-"PO-Revision-Date: 2026-11-26 18:14+0300\n"
+"PO-Revision-Date: 2026-12-03 21:00+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -242,7 +242,7 @@ msgstr ""
 #, kde-format
 msgid "Enter a replacement string, or select a previous one from the list."
 msgstr ""
-"Değiştirme dizisi girin veya daha önceden girilmiş bir tanesini listeden "
+"Değiştirme dizgesi girin veya daha önceden girilmiş bir tanesini listeden "
 "seçin."
 
 #: findreplace/kfinddialog.cpp:225
@@ -433,7 +433,7 @@ msgstr "Durdur"
 #, kde-format
 msgid "Your replacement string is referencing a capture greater than '\\%1', "
 msgstr ""
-"Yerine koyma diziniz “\\%1” ifadesinden daha geniş bir eşleşmeye başvuruyor."
+"Değiştirme dizgeniz “\\%1” ifadesinden daha geniş bir eşleşmeye başvuruyor."
 
 #: findreplace/kreplacedialog.cpp:154
 #, kde-format
