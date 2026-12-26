@@ -10,7 +10,7 @@
 #ifndef KRICHTEXTEDIT_H
 #define KRICHTEXTEDIT_H
 
-#include <ktextedit.h>
+#include "ktextedit.h"
 
 class QKeyEvent;
 
